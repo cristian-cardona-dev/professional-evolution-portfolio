@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-10T22:47:28Z",
+  "captured_at": "2026-12-11T15:08:44Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "e926ba1799598acb580867dca429262587810e89",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e926ba1799598acb580867dca429262587810e89",
-          "captured_at": "2026-11-21T18:25:46Z",
-          "title": "ai(web): contraste legible de las tarjetas de entrada en modo claro"
+          "id": "18db4acd4c997e67a0c6f8a47cd8d18e32c70fa4",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/18db4acd4c997e67a0c6f8a47cd8d18e32c70fa4",
+          "captured_at": "2026-12-11T14:01:30Z",
+          "title": "merge(iniciativa): document pull request verification"
         },
         {
-          "id": "4850bbcc3bcc7bb5790ccae6a76559457fe16f8f",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/4850bbcc3bcc7bb5790ccae6a76559457fe16f8f",
-          "captured_at": "2026-11-21T18:19:55Z",
-          "title": "ai(web): verificador de marca, metadatos, privacidad y contraste"
+          "id": "fdb963708f96c583cbd02c06c420a6d0fa8c4f74",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/fdb963708f96c583cbd02c06c420a6d0fa8c4f74",
+          "captured_at": "2026-12-11T14:00:22Z",
+          "title": "Merge remote-tracking branch 'origin/main' into issueflow/1453786090/2/gen1-2026-12-11T10-51-38"
         },
         {
-          "id": "11378e0f2c84c84c18d3322eb6dec315f3337493",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/11378e0f2c84c84c18d3322eb6dec315f3337493",
-          "captured_at": "2026-11-21T18:09:48Z",
-          "title": "ai(web): marca Geos Digital (renombrado desde GEOS Iniciativas Digitales)"
+          "id": "dd775d6102b7f904e1073f6046315489dc1b91aa",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/dd775d6102b7f904e1073f6046315489dc1b91aa",
+          "captured_at": "2026-12-11T13:59:24Z",
+          "title": "ci(iniciativa): trigger pilot validation after onboarding merge"
         }
       ],
       "releases": [
@@ -202,7 +202,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"ba7b7f117893474ba6571fbc42f45a3ebef905b1cb86a692fb254fc5f99bcac7\""
+      "etag": "\"5a22a50e4561384da995bb9aef3ee6de6127e9ebf037a2b77366376d07f57d33\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
