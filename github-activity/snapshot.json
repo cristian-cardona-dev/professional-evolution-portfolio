@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-12T09:36:33Z",
+  "captured_at": "2026-12-13T04:28:30Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -123,6 +123,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "6a7b6f0d1f3a80b907fdabf81f04378736a98c75",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/6a7b6f0d1f3a80b907fdabf81f04378736a98c75",
+          "captured_at": "2026-12-12T22:11:43Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "17ead6307baec99ec521110e625e16e8fec3bf33",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/17ead6307baec99ec521110e625e16e8fec3bf33",
           "captured_at": "2026-12-11T23:31:13Z",
@@ -135,19 +142,12 @@
           "captured_at": "2026-12-10T22:43:34Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "a48ccacb217608fa597c019657bf6c429f15cff5",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/a48ccacb217608fa597c019657bf6c429f15cff5",
-          "captured_at": "2026-12-09T20:58:46Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"5c9225a28611c257f99b00a871a31a785493bbe12e2d0f71bfa2c0b9f56b0a5d\""
+      "etag": "\"3694b1854cf677e66adf7e4c15c72b435905959b6e54b7d9a03c99d040e470bf\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "1573cf6f30b76a3901faede25243e28e5208fc81",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1573cf6f30b76a3901faede25243e28e5208fc81",
+          "captured_at": "2026-12-12T20:01:07Z",
+          "title": "ai(geos): establish design tokens, typography and reusable components (Issue #7) (#14)"
+        },
+        {
+          "id": "42e9e8955954e40f572367c7b5332918992e0df7",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/42e9e8955954e40f572367c7b5332918992e0df7",
+          "captured_at": "2026-12-12T09:38:39Z",
+          "title": "feat(web): rebrand Iniciativa Digital for GEOS Digital (#5)"
+        },
+        {
           "id": "18db4acd4c997e67a0c6f8a47cd8d18e32c70fa4",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/18db4acd4c997e67a0c6f8a47cd8d18e32c70fa4",
           "captured_at": "2026-12-11T14:01:30Z",
           "title": "merge(iniciativa): document pull request verification"
-        },
-        {
-          "id": "fdb963708f96c583cbd02c06c420a6d0fa8c4f74",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/fdb963708f96c583cbd02c06c420a6d0fa8c4f74",
-          "captured_at": "2026-12-11T14:00:22Z",
-          "title": "Merge remote-tracking branch 'origin/main' into issueflow/1453786090/2/gen1-2026-12-11T10-51-38"
-        },
-        {
-          "id": "dd775d6102b7f904e1073f6046315489dc1b91aa",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/dd775d6102b7f904e1073f6046315489dc1b91aa",
-          "captured_at": "2026-12-11T13:59:24Z",
-          "title": "ci(iniciativa): trigger pilot validation after onboarding merge"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
-      "etag": "\"5a22a50e4561384da995bb9aef3ee6de6127e9ebf037a2b77366376d07f57d33\""
+      "open_pull_requests": 2,
+      "etag": "\"618b4832564c58979015e799aa59a92c6d76d67b412a60523697fc11ecd45fd6\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
