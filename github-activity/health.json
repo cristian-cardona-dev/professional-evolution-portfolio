@@ -2,10 +2,6 @@
   "repositories": {
     "cristian-cardona-dev/professional-evolution-portfolio": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -123,15 +119,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/cloud-dashboard": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -249,15 +245,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/ai-chat-app": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -375,15 +371,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/ai-automation-workflow-lab": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -501,15 +497,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/HunterX": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -627,15 +623,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/iniciativa-digital": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -753,15 +749,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/marea-bistro-demo": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -879,15 +875,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/portfolio": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -1005,15 +1001,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/S.I-MaternitySpa": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -1131,15 +1127,15 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
     "cristian-cardona-dev/saas-mvp": [
       {
-        "date": "2026-11-16",
-        "success": true
-      },
-      {
         "date": "2026-11-17",
         "success": true
       },
@@ -1257,6 +1253,10 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ],
@@ -1311,6 +1311,10 @@
       },
       {
         "date": "2026-12-16",
+        "success": true
+      },
+      {
+        "date": "2026-12-17",
         "success": true
       }
     ]
