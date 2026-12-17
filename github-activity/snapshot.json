@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-17T13:07:50Z",
+  "captured_at": "2026-12-17T22:06:34Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "1c3401347af7dc376c6dc25f529c1bd2f23d22a8",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1c3401347af7dc376c6dc25f529c1bd2f23d22a8",
-          "captured_at": "2026-12-17T11:57:28Z",
-          "title": "Merge pull request #22 from cristian-cardona-dev/feat/decouple-pages-publish-from-merge"
+          "id": "a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
+          "captured_at": "2026-12-17T17:31:51Z",
+          "title": "Merge pull request #17 from cristian-cardona-dev/issueflow/1453786090/9/gen1-2026-12-15"
         },
         {
-          "id": "8aa3faf3a82e5fe2d6aa0cc7cbcb781faca85abe",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/8aa3faf3a82e5fe2d6aa0cc7cbcb781faca85abe",
-          "captured_at": "2026-12-17T11:37:23Z",
-          "title": "docs(ci): decouple Pages publication from merge"
+          "id": "c4d19aff38f94ff297e0bc0ac8bfd93a764f9164",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c4d19aff38f94ff297e0bc0ac8bfd93a764f9164",
+          "captured_at": "2026-12-17T17:28:59Z",
+          "title": "Merge remote-tracking branch 'origin/main' into pr-17"
         },
         {
-          "id": "28152d157dcf6dc1f29cb35e96cde5f9f8632a5d",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/28152d157dcf6dc1f29cb35e96cde5f9f8632a5d",
-          "captured_at": "2026-12-13T11:19:19Z",
-          "title": "ai(homepage): implement Issue8 homepage and navigation (#15)"
+          "id": "4ffa0d91d33a6c11b45ed15bbb6fc3e3af599908",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/4ffa0d91d33a6c11b45ed15bbb6fc3e3af599908",
+          "captured_at": "2026-12-17T17:17:59Z",
+          "title": "fix(ci): add statuses: write permission for branch protection status checks"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 5,
-      "etag": "\"4132aa72b8629884119c65f804ba84a24097f1dee22a2e330caa8b4d7400c696\""
+      "open_pull_requests": 4,
+      "etag": "\"3e74e5e4af874b3f0034b2313adc654685a72a721d512cd19c95e7cba858f032\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
