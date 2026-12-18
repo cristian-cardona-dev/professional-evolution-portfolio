@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-18T12:47:52Z",
+  "captured_at": "2026-12-18T22:00:04Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "158a9b4150b8e035424f95e8c8942a9d11145acb",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/158a9b4150b8e035424f95e8c8942a9d11145acb",
+          "captured_at": "2026-12-18T18:00:46Z",
+          "title": "Merge pull request #18 from cristian-cardona-dev/issueflow/1453786090/10/gen1-2026-12-15"
+        },
+        {
+          "id": "1e98a8057ed1029f79cae2e98f7c7bf8c8a1a6ff",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1e98a8057ed1029f79cae2e98f7c7bf8c8a1a6ff",
+          "captured_at": "2026-12-17T20:31:36Z",
+          "title": "ai(web): etiquetar proyectos por estado sin presentar ficcion como cliente (Issue #10)"
+        },
+        {
           "id": "a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
           "captured_at": "2026-12-17T17:31:51Z",
           "title": "Merge pull request #17 from cristian-cardona-dev/issueflow/1453786090/9/gen1-2026-12-15"
-        },
-        {
-          "id": "c4d19aff38f94ff297e0bc0ac8bfd93a764f9164",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c4d19aff38f94ff297e0bc0ac8bfd93a764f9164",
-          "captured_at": "2026-12-17T17:28:59Z",
-          "title": "Merge remote-tracking branch 'origin/main' into pr-17"
-        },
-        {
-          "id": "4ffa0d91d33a6c11b45ed15bbb6fc3e3af599908",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/4ffa0d91d33a6c11b45ed15bbb6fc3e3af599908",
-          "captured_at": "2026-12-17T17:17:59Z",
-          "title": "fix(ci): add statuses: write permission for branch protection status checks"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 4,
-      "etag": "\"3e74e5e4af874b3f0034b2313adc654685a72a721d512cd19c95e7cba858f032\""
+      "open_pull_requests": 3,
+      "etag": "\"2ec93df298250e1da6552c85d409d5c3e38dde67e32cc420b71530d5d886a3d4\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
