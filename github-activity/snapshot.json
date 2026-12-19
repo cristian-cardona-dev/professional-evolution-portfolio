@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-19T17:07:00Z",
+  "captured_at": "2026-12-19T21:20:05Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "c94405cdfa247117886e0800d4617ba7dc9e5130",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c94405cdfa247117886e0800d4617ba7dc9e5130",
-          "captured_at": "2026-12-19T15:42:03Z",
-          "title": "Merge pull request #24 from cristian-cardona-dev/issueflow/1453786090/12/gen1-2026-12-19T14-06-57"
+          "id": "c800a73342edc184aa1ebae80190ba490e9c7d57",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c800a73342edc184aa1ebae80190ba490e9c7d57",
+          "captured_at": "2026-12-19T20:31:52Z",
+          "title": "Merge pull request #35 from cristian-cardona-dev/issueflow/1453786090/27/gen1-2026-12-19T19-47-56"
         },
         {
-          "id": "d7e332069a302ea64187ba6ab83041f57ae3ae59",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/d7e332069a302ea64187ba6ab83041f57ae3ae59",
-          "captured_at": "2026-12-19T15:30:09Z",
-          "title": "ai(web): merge main design system and add contact journey (Issue #12)"
+          "id": "f0a66f3a460fc74cc44075be2b15ae0ee6cda8cb",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/f0a66f3a460fc74cc44075be2b15ae0ee6cda8cb",
+          "captured_at": "2026-12-19T20:17:27Z",
+          "title": "fix(web): mantener logo-compact.svg como icono alternativo (Issue #27)"
         },
         {
-          "id": "8c7afd764ece97f6114cd4ad58c22b6b261a5a60",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/8c7afd764ece97f6114cd4ad58c22b6b261a5a60",
-          "captured_at": "2026-12-19T15:20:00Z",
-          "title": "ai(web): align index.html with verify_web design rules (Issue #12)"
+          "id": "06c4d5cdff522cb74211fe3f6e9cfb0255e01743",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/06c4d5cdff522cb74211fe3f6e9cfb0255e01743",
+          "captured_at": "2026-12-19T20:09:57Z",
+          "title": "ai(web): favicon SVG derivado del simbolio de la Issue #26 (Issue #27)"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 2,
-      "etag": "\"01073f4e36754528fa8fd0b03a2cc66c3fb51a36e2b0087e00599e42fbe3a6d0\""
+      "open_pull_requests": 0,
+      "etag": "\"57c549552697c48f4822197674148f927fd48226e835afa01edfa734011f4dc2\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
