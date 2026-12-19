@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-19T05:15:09Z",
+  "captured_at": "2026-12-19T12:10:43Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -123,6 +123,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "4f711c50560d8c86a967d070cc927f9b1f8822e6",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/4f711c50560d8c86a967d070cc927f9b1f8822e6",
+          "captured_at": "2026-12-19T12:07:02Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "abe5c44470a7efc3b17c832f8f7a61b35f7fc65e",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/abe5c44470a7efc3b17c832f8f7a61b35f7fc65e",
           "captured_at": "2026-12-18T12:45:06Z",
@@ -135,19 +142,12 @@
           "captured_at": "2026-12-17T13:04:16Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "59ea2200faed67f4510e938685d5a130fe619763",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/59ea2200faed67f4510e938685d5a130fe619763",
-          "captured_at": "2026-12-16T17:14:53Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"e333bc40aa38e44cb3326995b72a1110a7f18f301f0065c5268c6b48510bcc9e\""
+      "etag": "\"9b2235d7e07abd9c6b6039be30ddb413640d0bb3c5d4a844c2d0947272549324\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "158a9b4150b8e035424f95e8c8942a9d11145acb",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/158a9b4150b8e035424f95e8c8942a9d11145acb",
-          "captured_at": "2026-12-18T18:00:46Z",
-          "title": "Merge pull request #18 from cristian-cardona-dev/issueflow/1453786090/10/gen1-2026-12-15"
+          "id": "03a35b338c533e56002bf0f8cc61f023daff0728",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/03a35b338c533e56002bf0f8cc61f023daff0728",
+          "captured_at": "2026-12-19T12:06:02Z",
+          "title": "Merge pull request #23 from cristian-cardona-dev/issueflow/1453786090/11/gen1-22546ce0"
         },
         {
-          "id": "1e98a8057ed1029f79cae2e98f7c7bf8c8a1a6ff",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1e98a8057ed1029f79cae2e98f7c7bf8c8a1a6ff",
-          "captured_at": "2026-12-17T20:31:36Z",
-          "title": "ai(web): etiquetar proyectos por estado sin presentar ficcion como cliente (Issue #10)"
+          "id": "95d2cacb279714482594df9e0928f704facabcbe",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/95d2cacb279714482594df9e0928f704facabcbe",
+          "captured_at": "2026-12-19T00:14:26Z",
+          "title": "chore: retrigger webhook delivery for PR #23"
         },
         {
-          "id": "a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/a4f3a0ead10cde8f25cdb917f15e4edd92adb07b",
-          "captured_at": "2026-12-17T17:31:51Z",
-          "title": "Merge pull request #17 from cristian-cardona-dev/issueflow/1453786090/9/gen1-2026-12-15"
+          "id": "3c04c83aa741c458cff877a0dc228ae04a774194",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/3c04c83aa741c458cff877a0dc228ae04a774194",
+          "captured_at": "2026-12-18T23:51:14Z",
+          "title": "Merge remote-tracking branch 'origin/main' into issueflow/1453786090/11/gen1-22546ce0"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 4,
-      "etag": "\"2ec93df298250e1da6552c85d409d5c3e38dde67e32cc420b71530d5d886a3d4\""
+      "open_pull_requests": 3,
+      "etag": "\"c412f0e120f08f366334e3d93520a9823c9ad0a08009bd80b18a9e24eb455687\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
