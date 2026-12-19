@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-19T12:10:43Z",
+  "captured_at": "2026-12-19T17:07:00Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "03a35b338c533e56002bf0f8cc61f023daff0728",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/03a35b338c533e56002bf0f8cc61f023daff0728",
-          "captured_at": "2026-12-19T12:06:02Z",
-          "title": "Merge pull request #23 from cristian-cardona-dev/issueflow/1453786090/11/gen1-22546ce0"
+          "id": "c94405cdfa247117886e0800d4617ba7dc9e5130",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c94405cdfa247117886e0800d4617ba7dc9e5130",
+          "captured_at": "2026-12-19T15:42:03Z",
+          "title": "Merge pull request #24 from cristian-cardona-dev/issueflow/1453786090/12/gen1-2026-12-19T14-06-57"
         },
         {
-          "id": "95d2cacb279714482594df9e0928f704facabcbe",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/95d2cacb279714482594df9e0928f704facabcbe",
-          "captured_at": "2026-12-19T00:14:26Z",
-          "title": "chore: retrigger webhook delivery for PR #23"
+          "id": "d7e332069a302ea64187ba6ab83041f57ae3ae59",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/d7e332069a302ea64187ba6ab83041f57ae3ae59",
+          "captured_at": "2026-12-19T15:30:09Z",
+          "title": "ai(web): merge main design system and add contact journey (Issue #12)"
         },
         {
-          "id": "3c04c83aa741c458cff877a0dc228ae04a774194",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/3c04c83aa741c458cff877a0dc228ae04a774194",
-          "captured_at": "2026-12-18T23:51:14Z",
-          "title": "Merge remote-tracking branch 'origin/main' into issueflow/1453786090/11/gen1-22546ce0"
+          "id": "8c7afd764ece97f6114cd4ad58c22b6b261a5a60",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/8c7afd764ece97f6114cd4ad58c22b6b261a5a60",
+          "captured_at": "2026-12-19T15:20:00Z",
+          "title": "ai(web): align index.html with verify_web design rules (Issue #12)"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 3,
-      "etag": "\"c412f0e120f08f366334e3d93520a9823c9ad0a08009bd80b18a9e24eb455687\""
+      "open_pull_requests": 2,
+      "etag": "\"01073f4e36754528fa8fd0b03a2cc66c3fb51a36e2b0087e00599e42fbe3a6d0\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
