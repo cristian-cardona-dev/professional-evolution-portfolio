@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-19T21:20:05Z",
+  "captured_at": "2026-12-20T05:03:09Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "c800a73342edc184aa1ebae80190ba490e9c7d57",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c800a73342edc184aa1ebae80190ba490e9c7d57",
-          "captured_at": "2026-12-19T20:31:52Z",
-          "title": "Merge pull request #35 from cristian-cardona-dev/issueflow/1453786090/27/gen1-2026-12-19T19-47-56"
+          "id": "b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
+          "captured_at": "2026-12-19T23:05:37Z",
+          "title": "Merge pull request #37 from cristian-cardona-dev/issueflow/1453786090/29/gen1-2026-12-19T21-57-56"
         },
         {
-          "id": "f0a66f3a460fc74cc44075be2b15ae0ee6cda8cb",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/f0a66f3a460fc74cc44075be2b15ae0ee6cda8cb",
-          "captured_at": "2026-12-19T20:17:27Z",
-          "title": "fix(web): mantener logo-compact.svg como icono alternativo (Issue #27)"
+          "id": "e4250431d20c572a12a8a451c0e2e8e104174a75",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e4250431d20c572a12a8a451c0e2e8e104174a75",
+          "captured_at": "2026-12-19T22:26:04Z",
+          "title": "ai(web): mockup local del concepto del asistente en su tarjeta (Issue #29)"
         },
         {
-          "id": "06c4d5cdff522cb74211fe3f6e9cfb0255e01743",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/06c4d5cdff522cb74211fe3f6e9cfb0255e01743",
-          "captured_at": "2026-12-19T20:09:57Z",
-          "title": "ai(web): favicon SVG derivado del simbolio de la Issue #26 (Issue #27)"
+          "id": "3d7524f6a066eab02a5cd11a725f7be25c7760ea",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/3d7524f6a066eab02a5cd11a725f7be25c7760ea",
+          "captured_at": "2026-12-19T21:57:03Z",
+          "title": "Merge pull request #36 from cristian-cardona-dev/issueflow/1453786090/28/gen1-2026-12-19T20-32-56"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 0,
-      "etag": "\"57c549552697c48f4822197674148f927fd48226e835afa01edfa734011f4dc2\""
+      "open_pull_requests": 1,
+      "etag": "\"72cde9fe20b486ed7fe24efc141402179b79852bbb9b3b88cbfbbb6055f9ed09\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
