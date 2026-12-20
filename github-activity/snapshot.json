@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-20T05:03:09Z",
+  "captured_at": "2026-12-20T12:19:03Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -123,6 +123,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "ded8c589bf0226ace7e2510b27265d53a69558ee",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/ded8c589bf0226ace7e2510b27265d53a69558ee",
+          "captured_at": "2026-12-20T12:16:24Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "4f711c50560d8c86a967d070cc927f9b1f8822e6",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/4f711c50560d8c86a967d070cc927f9b1f8822e6",
           "captured_at": "2026-12-19T12:07:02Z",
@@ -135,19 +142,12 @@
           "captured_at": "2026-12-18T12:45:06Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "16cf0a0240e6bc8e8830a711cd05e6e0fe266998",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/16cf0a0240e6bc8e8830a711cd05e6e0fe266998",
-          "captured_at": "2026-12-17T13:04:16Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"9b2235d7e07abd9c6b6039be30ddb413640d0bb3c5d4a844c2d0947272549324\""
+      "etag": "\"a8900b5a2c111bc157593af83c1e81bc68b1605603f8afa2d609fd0fdef798f4\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "9008a627cda6552073124c070bb9f5c6b54845aa",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/9008a627cda6552073124c070bb9f5c6b54845aa",
+          "captured_at": "2026-12-20T10:27:32Z",
+          "title": "Merge pull request #38 from cristian-cardona-dev/issueflow/1453786090/30/gen1-2026-12-19T23-07-56"
+        },
+        {
+          "id": "aaf94749c5e457f514aa57220b322e470ae36e2e",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/aaf94749c5e457f514aa57220b322e470ae36e2e",
+          "captured_at": "2026-12-19T23:40:14Z",
+          "title": "ai(web): muestras visuales de los formatos de contenido (Issue #30)"
+        },
+        {
           "id": "b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
           "captured_at": "2026-12-19T23:05:37Z",
           "title": "Merge pull request #37 from cristian-cardona-dev/issueflow/1453786090/29/gen1-2026-12-19T21-57-56"
-        },
-        {
-          "id": "e4250431d20c572a12a8a451c0e2e8e104174a75",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e4250431d20c572a12a8a451c0e2e8e104174a75",
-          "captured_at": "2026-12-19T22:26:04Z",
-          "title": "ai(web): mockup local del concepto del asistente en su tarjeta (Issue #29)"
-        },
-        {
-          "id": "3d7524f6a066eab02a5cd11a725f7be25c7760ea",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/3d7524f6a066eab02a5cd11a725f7be25c7760ea",
-          "captured_at": "2026-12-19T21:57:03Z",
-          "title": "Merge pull request #36 from cristian-cardona-dev/issueflow/1453786090/28/gen1-2026-12-19T20-32-56"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
-      "etag": "\"72cde9fe20b486ed7fe24efc141402179b79852bbb9b3b88cbfbbb6055f9ed09\""
+      "open_pull_requests": 0,
+      "etag": "\"f8d3f28966745c5bd9571762beb488aa543c212f18eae90f5916ca8d3a3af6d9\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
