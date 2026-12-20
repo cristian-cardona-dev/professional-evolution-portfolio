@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-20T12:19:03Z",
+  "captured_at": "2026-12-20T21:38:06Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "9008a627cda6552073124c070bb9f5c6b54845aa",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/9008a627cda6552073124c070bb9f5c6b54845aa",
-          "captured_at": "2026-12-20T10:27:32Z",
-          "title": "Merge pull request #38 from cristian-cardona-dev/issueflow/1453786090/30/gen1-2026-12-19T23-07-56"
+          "id": "7f91f35aa762fa530e9cf63e25b72c3df978b38b",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/7f91f35aa762fa530e9cf63e25b72c3df978b38b",
+          "captured_at": "2026-12-20T20:12:59Z",
+          "title": "Merge pull request #50 from cristian-cardona-dev/issueflow/1453786090/34/gen1-2026-12-20T15-42-57"
         },
         {
-          "id": "aaf94749c5e457f514aa57220b322e470ae36e2e",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/aaf94749c5e457f514aa57220b322e470ae36e2e",
-          "captured_at": "2026-12-19T23:40:14Z",
-          "title": "ai(web): muestras visuales de los formatos de contenido (Issue #30)"
+          "id": "6e626736743e696f82ba1381b3bea737da3eb571",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/6e626736743e696f82ba1381b3bea737da3eb571",
+          "captured_at": "2026-12-20T19:15:42Z",
+          "title": "ai(web): alinear el logotipo con la referencia (cinta, esferas, chevron, wordmark) (Issue #34)"
         },
         {
-          "id": "b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/b04d8c947dc0986255fc5a1ff1ff0f1fe6cee2c2",
-          "captured_at": "2026-12-19T23:05:37Z",
-          "title": "Merge pull request #37 from cristian-cardona-dev/issueflow/1453786090/29/gen1-2026-12-19T21-57-56"
+          "id": "37b7cad48102be6b320102f10021fb520b9f72fa",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/37b7cad48102be6b320102f10021fb520b9f72fa",
+          "captured_at": "2026-12-20T17:22:12Z",
+          "title": "ai(web): recrear logotipo GEOS Digital fiel a la referencia (Issue #34)"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 0,
-      "etag": "\"f8d3f28966745c5bd9571762beb488aa543c212f18eae90f5916ca8d3a3af6d9\""
+      "open_pull_requests": 1,
+      "etag": "\"1eb9409870031457594a97cb4d667a5214d37e016aa59b3e7fea483753257795\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
