@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-20T21:38:06Z",
+  "captured_at": "2026-12-21T05:42:22Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "7f91f35aa762fa530e9cf63e25b72c3df978b38b",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/7f91f35aa762fa530e9cf63e25b72c3df978b38b",
-          "captured_at": "2026-12-20T20:12:59Z",
-          "title": "Merge pull request #50 from cristian-cardona-dev/issueflow/1453786090/34/gen1-2026-12-20T15-42-57"
+          "id": "af57b6c0c216a3117ef760b020255789e691c06e",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/af57b6c0c216a3117ef760b020255789e691c06e",
+          "captured_at": "2026-12-20T21:38:10Z",
+          "title": "Merge pull request #51 from cristian-cardona-dev/issueflow/1453786090/40/gen1-2026-12-20T20-17-56"
         },
         {
-          "id": "6e626736743e696f82ba1381b3bea737da3eb571",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/6e626736743e696f82ba1381b3bea737da3eb571",
-          "captured_at": "2026-12-20T19:15:42Z",
-          "title": "ai(web): alinear el logotipo con la referencia (cinta, esferas, chevron, wordmark) (Issue #34)"
+          "id": "076cb8cb80184104c72a02a98f09b1d0fa526360",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/076cb8cb80184104c72a02a98f09b1d0fa526360",
+          "captured_at": "2026-12-20T21:18:13Z",
+          "title": "docs: aclarar disponibilidad de Bodoni BD BT y proponer alternativa libre (Issue #40)"
         },
         {
-          "id": "37b7cad48102be6b320102f10021fb520b9f72fa",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/37b7cad48102be6b320102f10021fb520b9f72fa",
-          "captured_at": "2026-12-20T17:22:12Z",
-          "title": "ai(web): recrear logotipo GEOS Digital fiel a la referencia (Issue #34)"
+          "id": "edf7975b9bde681335d4ad23ac994e12c65e65c1",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/edf7975b9bde681335d4ad23ac994e12c65e65c1",
+          "captured_at": "2026-12-20T21:02:12Z",
+          "title": "ai(web): cambiar la fuente por Bodoni BD BT (Issue #40)"
         }
       ],
       "releases": [
@@ -201,8 +201,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
-      "etag": "\"1eb9409870031457594a97cb4d667a5214d37e016aa59b3e7fea483753257795\""
+      "open_pull_requests": 0,
+      "etag": "\"dd0e90f110bc3f2a0abe1188caa94fdf4277c0ce888ce16bfa87df36990c0c74\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
