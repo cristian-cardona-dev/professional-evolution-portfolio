@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-21T15:25:21Z",
+  "captured_at": "2026-12-22T00:37:33Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "e2459a38de3a04b9ff7b22939abfcc20a98b32ca",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e2459a38de3a04b9ff7b22939abfcc20a98b32ca",
-          "captured_at": "2026-12-21T13:31:21Z",
-          "title": "Merge pull request #54 from cristian-cardona-dev/issueflow/1453786090/43/gen1-2026-12-21T10-16-56"
+          "id": "926796b5c5f91d0a7425602c6c018e7496e2a7c0",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/926796b5c5f91d0a7425602c6c018e7496e2a7c0",
+          "captured_at": "2026-12-21T15:57:15Z",
+          "title": "Merge pull request #55 from cristian-cardona-dev/issueflow/1453786090/44/gen1-2026-12-21T13-32-56"
         },
         {
-          "id": "1c2830cd004904aef6b73916c27fa7b22cbe74e7",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1c2830cd004904aef6b73916c27fa7b22cbe74e7",
-          "captured_at": "2026-12-21T11:34:28Z",
-          "title": "ai(web): tipografia consistente con escala de tokens (Issue #43)"
+          "id": "f361c3db4e58dd3b81462fa2f0c57c505b43257f",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/f361c3db4e58dd3b81462fa2f0c57c505b43257f",
+          "captured_at": "2026-12-21T15:17:13Z",
+          "title": "Merge origin/main (Issue #43) into Issue #44"
         },
         {
-          "id": "f13175201233a7a6f9f8da5f07c2acdf71de9cc3",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/f13175201233a7a6f9f8da5f07c2acdf71de9cc3",
-          "captured_at": "2026-12-21T10:03:56Z",
-          "title": "Merge pull request #53 from cristian-cardona-dev/issueflow/1453786090/42/gen1-2026-12-21T07-30-57"
+          "id": "d395f57b6d95f42a1a872ac6d52844be90840efd",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/d395f57b6d95f42a1a872ac6d52844be90840efd",
+          "captured_at": "2026-12-21T15:01:51Z",
+          "title": "ai(web): redisenar hero y navegacion principal (Issue #44)"
         }
       ],
       "releases": [
@@ -202,7 +202,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 1,
-      "etag": "\"f715c8a3e3ed76d00fb84d5e36cdaf89d3d35d42db89d980acc06c440e41de45\""
+      "etag": "\"3fd28afbcc9e2587bab435d46dbadad8d3d9ed73b6c9d74d65fa70f6b1dedc1c\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
