@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-22T14:03:10Z",
+  "captured_at": "2026-12-22T23:08:36Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -174,22 +174,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "75b3e47fe29355046fe295dc56dc6ef367ece061",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/75b3e47fe29355046fe295dc56dc6ef367ece061",
-          "captured_at": "2026-12-22T09:29:31Z",
-          "title": "Merge pull request #56 from cristian-cardona-dev/issueflow/1453786090/45/gen1-2026-12-21T15-57-57"
+          "id": "e44d6d40da15fabd4f0f8d4d5b3c3b7d3728f0f8",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e44d6d40da15fabd4f0f8d4d5b3c3b7d3728f0f8",
+          "captured_at": "2026-12-22T16:00:28Z",
+          "title": "Merge pull request #57 from cristian-cardona-dev/issueflow/1453786090/46/gen1-2026-12-22T10-17-56"
         },
         {
-          "id": "93f49159c177698afceedb39a52efcd7c57ec914",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/93f49159c177698afceedb39a52efcd7c57ec914",
-          "captured_at": "2026-12-22T09:24:24Z",
-          "title": "ai(web): capturas desktop 1440x900 y mobile 390x844 con viewport identificado (Issue #45)"
+          "id": "e9d18b08c25683122506487da07fc9452549f75f",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e9d18b08c25683122506487da07fc9452549f75f",
+          "captured_at": "2026-12-22T11:22:39Z",
+          "title": "ai(web): capturas de cada tarjeta desktop 1440x900 y mobile 390x844 con viewport identificado (Issue #46)"
         },
         {
-          "id": "7753aaea3f3b1e55e42ce523b50ff205afe0d360",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/7753aaea3f3b1e55e42ce523b50ff205afe0d360",
-          "captured_at": "2026-12-22T09:00:58Z",
-          "title": "ai(web): atender revision de tarjetas y acentos (Issue #45)"
+          "id": "e09c7d15f1dfd6c34f000c2c5027d7bcf966787c",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e09c7d15f1dfd6c34f000c2c5027d7bcf966787c",
+          "captured_at": "2026-12-22T11:22:35Z",
+          "title": "ai(web): renovar portfolio y tarjetas de proyectos con cuadricula adaptable y media 8/5 (Issue #46)"
         }
       ],
       "releases": [
@@ -202,7 +202,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 1,
-      "etag": "\"b7bef4a50b1a7b7884e5b1e179e77c97e6b5999bff801d8264b0995dba29afe9\""
+      "etag": "\"8439dcd1d2485258ebd8c4ab9223d35869f82a29456e5146fe7b40fc47abe917\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
