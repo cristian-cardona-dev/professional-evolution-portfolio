@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-23T13:50:57Z",
+  "captured_at": "2026-12-23T22:57:36Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -175,22 +175,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "96fcbb662b1bd3f190055db286a809f6ad88a14c",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/96fcbb662b1bd3f190055db286a809f6ad88a14c",
-          "captured_at": "2026-12-23T12:38:23Z",
-          "title": "Merge pull request #65 from cristian-cardona-dev/fix/pages-push-main"
+          "id": "b19e51d1b6c1b171f8de92e7a488f9fe1d2bd0a6",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/b19e51d1b6c1b171f8de92e7a488f9fe1d2bd0a6",
+          "captured_at": "2026-12-23T17:34:01Z",
+          "title": "Merge pull request #68 from cristian-cardona-dev/issueflow/1453786090/63/gen1-2026-12-23T15-58-57"
         },
         {
-          "id": "1beee0f39d1930d5a4214c92dbae5bf1660fabc6",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1beee0f39d1930d5a4214c92dbae5bf1660fabc6",
-          "captured_at": "2026-12-23T12:35:20Z",
-          "title": "fix(pages): deploy automatically on pushes to main"
+          "id": "5f68e67f0794ce3b997c24c25dadabc70db3051c",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/5f68e67f0794ce3b997c24c25dadabc70db3051c",
+          "captured_at": "2026-12-23T17:25:21Z",
+          "title": "docs(evidence): add desktop and mobile screenshots for Issue63"
         },
         {
-          "id": "958e9f899b63a1e0490b11473ad77b19202cf6da",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/958e9f899b63a1e0490b11473ad77b19202cf6da",
-          "captured_at": "2026-12-23T12:17:15Z",
-          "title": "Merge pull request #64 from cristian-cardona-dev/issueflow/1453786090/47/gen1-2026-12-22T16-02-57"
+          "id": "963ab9965899cc3111ac1005ef1578c7a37b669a",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/963ab9965899cc3111ac1005ef1578c7a37b669a",
+          "captured_at": "2026-12-23T17:01:54Z",
+          "title": "feat(editorial): add local approval control for showcase and social versions"
         }
       ],
       "releases": [
@@ -202,8 +202,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 0,
-      "etag": "\"5261ebf4ba672e5dd309a307398bd1ab04cd4ae70f4bdf97a1eb77fea9563c82\""
+      "open_pull_requests": 1,
+      "etag": "\"ad16670d979e460d18307c733135690736cc444a257be07a5abf245b6ebc753a\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
