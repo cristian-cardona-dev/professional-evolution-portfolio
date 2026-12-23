@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-23T06:01:48Z",
+  "captured_at": "2026-12-23T13:50:57Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -20,6 +20,7 @@
     "https://github.com/cristian-cardona-dev/HunterX",
     "https://github.com/cristian-cardona-dev/iniciativa-digital",
     "https://github.com/cristian-cardona-dev/marea-bistro-demo",
+    "https://github.com/cristian-cardona-dev/opencode",
     "https://github.com/cristian-cardona-dev/portfolio",
     "https://github.com/cristian-cardona-dev/professional-evolution-portfolio",
     "https://github.com/cristian-cardona-dev/S.I-MaternitySpa",
@@ -123,6 +124,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "39babee4a44c54bd807a0e811469d97e2298e5d8",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/39babee4a44c54bd807a0e811469d97e2298e5d8",
+          "captured_at": "2026-12-23T13:49:19Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "d9f6ff9a5b10b9cd0a7bd972a28531e8d39128df",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/d9f6ff9a5b10b9cd0a7bd972a28531e8d39128df",
           "captured_at": "2026-12-22T14:00:24Z",
@@ -135,19 +143,12 @@
           "captured_at": "2026-12-21T15:20:09Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "ded8c589bf0226ace7e2510b27265d53a69558ee",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/ded8c589bf0226ace7e2510b27265d53a69558ee",
-          "captured_at": "2026-12-20T12:16:24Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"3ca62fdae7d1927b28ab6a61a7deaaabe4ff8bf962b54b827a54b40a7173f837\""
+      "etag": "\"c029ca6e9604753205d578263bb783f9826a01e9adee69a270fddf2a06713b25\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -174,22 +175,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "e44d6d40da15fabd4f0f8d4d5b3c3b7d3728f0f8",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e44d6d40da15fabd4f0f8d4d5b3c3b7d3728f0f8",
-          "captured_at": "2026-12-22T16:00:28Z",
-          "title": "Merge pull request #57 from cristian-cardona-dev/issueflow/1453786090/46/gen1-2026-12-22T10-17-56"
+          "id": "96fcbb662b1bd3f190055db286a809f6ad88a14c",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/96fcbb662b1bd3f190055db286a809f6ad88a14c",
+          "captured_at": "2026-12-23T12:38:23Z",
+          "title": "Merge pull request #65 from cristian-cardona-dev/fix/pages-push-main"
         },
         {
-          "id": "e9d18b08c25683122506487da07fc9452549f75f",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e9d18b08c25683122506487da07fc9452549f75f",
-          "captured_at": "2026-12-22T11:22:39Z",
-          "title": "ai(web): capturas de cada tarjeta desktop 1440x900 y mobile 390x844 con viewport identificado (Issue #46)"
+          "id": "1beee0f39d1930d5a4214c92dbae5bf1660fabc6",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/1beee0f39d1930d5a4214c92dbae5bf1660fabc6",
+          "captured_at": "2026-12-23T12:35:20Z",
+          "title": "fix(pages): deploy automatically on pushes to main"
         },
         {
-          "id": "e09c7d15f1dfd6c34f000c2c5027d7bcf966787c",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/e09c7d15f1dfd6c34f000c2c5027d7bcf966787c",
-          "captured_at": "2026-12-22T11:22:35Z",
-          "title": "ai(web): renovar portfolio y tarjetas de proyectos con cuadricula adaptable y media 8/5 (Issue #46)"
+          "id": "958e9f899b63a1e0490b11473ad77b19202cf6da",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/958e9f899b63a1e0490b11473ad77b19202cf6da",
+          "captured_at": "2026-12-23T12:17:15Z",
+          "title": "Merge pull request #64 from cristian-cardona-dev/issueflow/1453786090/47/gen1-2026-12-22T16-02-57"
         }
       ],
       "releases": [
@@ -201,8 +202,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
-      "etag": "\"8439dcd1d2485258ebd8c4ab9223d35869f82a29456e5146fe7b40fc47abe917\""
+      "open_pull_requests": 0,
+      "etag": "\"5261ebf4ba672e5dd309a307398bd1ab04cd4ae70f4bdf97a1eb77fea9563c82\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
@@ -233,6 +234,36 @@
       "deployments": [],
       "open_pull_requests": 0,
       "etag": "\"bb74d15bbb2f40b341f746e2051a2e6a0da2852c3657bc622163929dc0323bff\""
+    },
+    {
+      "id": "cristian-cardona-dev/opencode",
+      "url": "https://github.com/cristian-cardona-dev/opencode",
+      "visibility": "public",
+      "pull_requests": [],
+      "commits": [
+        {
+          "id": "0ba8cb07adf79ac1efe4325ba65aa33279d6b28e",
+          "url": "https://github.com/cristian-cardona-dev/opencode/commit/0ba8cb07adf79ac1efe4325ba65aa33279d6b28e",
+          "captured_at": "2026-12-23T11:30:22Z",
+          "title": "feat(cli-rs): wire in-TUI updater, unified upgrade delegation, and Windows image retention (#75568)"
+        },
+        {
+          "id": "f84772902995142eea927ae5fc05282dc5ab91fe",
+          "url": "https://github.com/cristian-cardona-dev/opencode/commit/f84772902995142eea927ae5fc05282dc5ab91fe",
+          "captured_at": "2026-12-23T11:13:59Z",
+          "title": "fix(cli-rs): fix Windows test and PATH lookup failures from check-cli-rs (#75575)"
+        },
+        {
+          "id": "4abc48888704d1ee85360c3edaae51b3cdf97eb3",
+          "url": "https://github.com/cristian-cardona-dev/opencode/commit/4abc48888704d1ee85360c3edaae51b3cdf97eb3",
+          "captured_at": "2026-12-23T11:00:04Z",
+          "title": "fix(core): match absolute path rules against relative file resources (#75588)"
+        }
+      ],
+      "releases": [],
+      "deployments": [],
+      "open_pull_requests": 0,
+      "etag": "\"40b19faba7ce328ec35b2c3fdbff6f3c5f68e9b01acfc922e6b02ffb05221483\""
     },
     {
       "id": "cristian-cardona-dev/portfolio",
