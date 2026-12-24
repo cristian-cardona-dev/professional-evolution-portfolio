@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-23T22:57:36Z",
+  "captured_at": "2026-12-24T06:06:56Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -202,7 +202,7 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
+      "open_pull_requests": 2,
       "etag": "\"ad16670d979e460d18307c733135690736cc444a257be07a5abf245b6ebc753a\""
     },
     {
