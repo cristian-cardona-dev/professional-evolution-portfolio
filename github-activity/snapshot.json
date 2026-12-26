@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-26T13:06:04Z",
+  "captured_at": "2026-12-26T21:51:02Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -175,22 +175,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "6f861590e9e39caf03962af681edce4148e8e150",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/6f861590e9e39caf03962af681edce4148e8e150",
-          "captured_at": "2026-12-26T12:36:08Z",
-          "title": "Merge PR #76: public sanitized Pages artifact with approved-only catalog"
+          "id": "dbfb2c98f91140c05d6f5244788ba54705e7ebab",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/dbfb2c98f91140c05d6f5244788ba54705e7ebab",
+          "captured_at": "2026-12-26T21:26:53Z",
+          "title": "Merge pull request #79 from cristian-cardona-dev/feat/nueva-portada-geos"
         },
         {
-          "id": "8a7f34f1482210750c6f1029b7ba46dd165a1b7e",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/8a7f34f1482210750c6f1029b7ba46dd165a1b7e",
-          "captured_at": "2026-12-26T11:19:40Z",
-          "title": "feat(issue74): public sanitized pages artifact with approved-only catalog"
+          "id": "bc456c6b74b21be2db07d38604ea2776c4c929a6",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/bc456c6b74b21be2db07d38604ea2776c4c929a6",
+          "captured_at": "2026-12-26T21:24:53Z",
+          "title": "test(web): reescribe verify_web para la nueva portada y adapta tests del showcase retirado"
         },
         {
-          "id": "67180030e712e751bc2d65c6a1c53dc7f2894b39",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/67180030e712e751bc2d65c6a1c53dc7f2894b39",
-          "captured_at": "2026-12-24T16:56:00Z",
-          "title": "Merge pull request #73 from cristian-cardona-dev/implement/issue61"
+          "id": "db01e87f126bb0d04471a56e0a6d0ad231ab3d69",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/db01e87f126bb0d04471a56e0a6d0ad231ab3d69",
+          "captured_at": "2026-12-26T21:16:39Z",
+          "title": "feat(web): nueva portada GEOS Digital aprobada (borrador)"
         }
       ],
       "releases": [
@@ -203,7 +203,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"6532e1073daa297f2afcb97c764cceacdc6961756c38859bedfdce85746d2b61\""
+      "etag": "\"af14a7ab26017e51cdb69c7bb8c1a0221db24b10025ea6624a887e0e87a3ff3b\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
@@ -212,28 +212,28 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "ccd2b70e75bfd7b1b5e6594b44ea2cb19b52c672",
+          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/ccd2b70e75bfd7b1b5e6594b44ea2cb19b52c672",
+          "captured_at": "2026-12-26T21:38:59Z",
+          "title": "feat(marea): mejora x10 con parallax, carta completa y reserva demostrable (#3)"
+        },
+        {
+          "id": "df4527e489331a3f71e782f7e482b06f82cea884",
+          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/df4527e489331a3f71e782f7e482b06f82cea884",
+          "captured_at": "2026-12-26T21:38:35Z",
+          "title": "feat(marea): mejora x10 con parallax, carta completa y reserva demostrable"
+        },
+        {
           "id": "7c87c58a0efa31c7ab322db06affe1343d2faa13",
           "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/7c87c58a0efa31c7ab322db06affe1343d2faa13",
           "captured_at": "2026-11-10T14:10:51Z",
           "title": "ai(release): add changelog and bump 0.0.3 (risk-low)"
-        },
-        {
-          "id": "ee9eb0fc3fbed89b57b94cdfa629268b7f9b5f5d",
-          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/ee9eb0fc3fbed89b57b94cdfa629268b7f9b5f5d",
-          "captured_at": "2026-11-10T13:56:40Z",
-          "title": "ai(marea-motion): fix js fallback parallax progress and drop cross-dish image fallbacks"
-        },
-        {
-          "id": "8467188dc30ce2d78e8d79d41f7b1cc8a2906f40",
-          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/8467188dc30ce2d78e8d79d41f7b1cc8a2906f40",
-          "captured_at": "2026-11-10T13:27:13Z",
-          "title": "ai(marea-motion): complete footer reveal range so it reaches full opacity"
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"bb74d15bbb2f40b341f746e2051a2e6a0da2852c3657bc622163929dc0323bff\""
+      "etag": "\"5d37769467fa2b63a466cd8fc540c7598942a05ef79aa8f2269fb66dbf798977\""
     },
     {
       "id": "cristian-cardona-dev/opencode",
