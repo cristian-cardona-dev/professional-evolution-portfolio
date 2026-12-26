@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-26T05:54:54Z",
+  "captured_at": "2026-12-26T13:06:04Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -124,6 +124,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "cdbcd1967fc72ccf482de8be2e833ad4b07b1f68",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/cdbcd1967fc72ccf482de8be2e833ad4b07b1f68",
+          "captured_at": "2026-12-26T13:03:13Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "34fbe2b25c9aafae5c0e97d5b01d181205131375",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/34fbe2b25c9aafae5c0e97d5b01d181205131375",
           "captured_at": "2026-12-25T13:46:40Z",
@@ -136,19 +143,12 @@
           "captured_at": "2026-12-24T13:53:18Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "39babee4a44c54bd807a0e811469d97e2298e5d8",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/39babee4a44c54bd807a0e811469d97e2298e5d8",
-          "captured_at": "2026-12-23T13:49:19Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"8d706c6b26e96b8a8fe782cb8dd78e40409d02768a13c83e44e9a9eaf85c421d\""
+      "etag": "\"fd440b4126e7b5e15a7b9d1f6702ad73a1c4b0342b4dd327c4e52b7e9fbc06ee\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -175,22 +175,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "6f861590e9e39caf03962af681edce4148e8e150",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/6f861590e9e39caf03962af681edce4148e8e150",
+          "captured_at": "2026-12-26T12:36:08Z",
+          "title": "Merge PR #76: public sanitized Pages artifact with approved-only catalog"
+        },
+        {
+          "id": "8a7f34f1482210750c6f1029b7ba46dd165a1b7e",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/8a7f34f1482210750c6f1029b7ba46dd165a1b7e",
+          "captured_at": "2026-12-26T11:19:40Z",
+          "title": "feat(issue74): public sanitized pages artifact with approved-only catalog"
+        },
+        {
           "id": "67180030e712e751bc2d65c6a1c53dc7f2894b39",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/67180030e712e751bc2d65c6a1c53dc7f2894b39",
           "captured_at": "2026-12-24T16:56:00Z",
           "title": "Merge pull request #73 from cristian-cardona-dev/implement/issue61"
-        },
-        {
-          "id": "851aee5c760ea7a6f8f80e4483f2defd6695e4f5",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/851aee5c760ea7a6f8f80e4483f2defd6695e4f5",
-          "captured_at": "2026-12-24T16:54:41Z",
-          "title": "Merge remote-tracking branch 'origin/main' into HEAD"
-        },
-        {
-          "id": "409c9f649b262596620b8768b03703269338517b",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/409c9f649b262596620b8768b03703269338517b",
-          "captured_at": "2026-12-24T16:48:57Z",
-          "title": "Merge pull request #72 from cristian-cardona-dev/implement/issue60"
         }
       ],
       "releases": [
@@ -203,7 +203,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"0b0abbf71dda40410b223236b1a9bfec0a26fbfee54f98e8230ab8ead021fe14\""
+      "etag": "\"6532e1073daa297f2afcb97c764cceacdc6961756c38859bedfdce85746d2b61\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
