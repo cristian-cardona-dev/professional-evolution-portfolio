@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-26T21:51:02Z",
+  "captured_at": "2026-12-27T05:47:29Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -15,6 +15,7 @@
   "allowed_repositories": [
     "https://github.com/cristian-cardona-dev/ai-automation-workflow-lab",
     "https://github.com/cristian-cardona-dev/ai-chat-app",
+    "https://github.com/cristian-cardona-dev/barberia-demo",
     "https://github.com/cristian-cardona-dev/cloud-dashboard",
     "https://github.com/cristian-cardona-dev/cristian-cardona-dev",
     "https://github.com/cristian-cardona-dev/HunterX",
@@ -23,6 +24,7 @@
     "https://github.com/cristian-cardona-dev/opencode",
     "https://github.com/cristian-cardona-dev/portfolio",
     "https://github.com/cristian-cardona-dev/professional-evolution-portfolio",
+    "https://github.com/cristian-cardona-dev/robin-barber-propuesta",
     "https://github.com/cristian-cardona-dev/S.I-MaternitySpa",
     "https://github.com/cristian-cardona-dev/saas-mvp"
   ],
@@ -86,6 +88,36 @@
       "deployments": [],
       "open_pull_requests": 0,
       "etag": "\"7b3e3417a8ffb0c23af3dfbeda8050e9cfcd3885599bdfca87226e874fea6a74\""
+    },
+    {
+      "id": "cristian-cardona-dev/barberia-demo",
+      "url": "https://github.com/cristian-cardona-dev/barberia-demo",
+      "visibility": "public",
+      "pull_requests": [],
+      "commits": [
+        {
+          "id": "d4c59e158ea0306cc66f1d81033df9d7b28f6684",
+          "url": "https://github.com/cristian-cardona-dev/barberia-demo/commit/d4c59e158ea0306cc66f1d81033df9d7b28f6684",
+          "captured_at": "2026-12-26T22:42:54Z",
+          "title": "chore(web): retirar foto de la versión anterior sillon.svg"
+        },
+        {
+          "id": "f9dfcb3ce68c74fe62e897a0e523f30465a5c6f3",
+          "url": "https://github.com/cristian-cardona-dev/barberia-demo/commit/f9dfcb3ce68c74fe62e897a0e523f30465a5c6f3",
+          "captured_at": "2026-12-26T22:42:48Z",
+          "title": "chore(web): retirar foto de la versión anterior herramientas.svg"
+        },
+        {
+          "id": "3a75caa7712013b36ad9c505a7c04e16d16ea888",
+          "url": "https://github.com/cristian-cardona-dev/barberia-demo/commit/3a75caa7712013b36ad9c505a7c04e16d16ea888",
+          "captured_at": "2026-12-26T22:42:43Z",
+          "title": "chore(web): retirar foto de la versión anterior degradado.svg"
+        }
+      ],
+      "releases": [],
+      "deployments": [],
+      "open_pull_requests": 0,
+      "etag": "\"f583bfd4b1e56c1973944ae23113ad2ba1f27bf4af32cbbbdd9c6c57ac2ca9cf\""
     },
     {
       "id": "cristian-cardona-dev/cloud-dashboard",
@@ -175,22 +207,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "a18df78b1ed24157192b87bc0778d83c9e0a009c",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/a18df78b1ed24157192b87bc0778d83c9e0a009c",
+          "captured_at": "2026-12-26T22:49:46Z",
+          "title": "Merge pull request #85 from cristian-cardona-dev/feat/demo-barberia-geos"
+        },
+        {
+          "id": "3f09e8a362794a6027085427f496d4d08c53ac88",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/3f09e8a362794a6027085427f496d4d08c53ac88",
+          "captured_at": "2026-12-26T22:48:16Z",
+          "title": "feat(web): seccion Demos para negocios locales con Sal & Navaja"
+        },
+        {
           "id": "dbfb2c98f91140c05d6f5244788ba54705e7ebab",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/dbfb2c98f91140c05d6f5244788ba54705e7ebab",
           "captured_at": "2026-12-26T21:26:53Z",
           "title": "Merge pull request #79 from cristian-cardona-dev/feat/nueva-portada-geos"
-        },
-        {
-          "id": "bc456c6b74b21be2db07d38604ea2776c4c929a6",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/bc456c6b74b21be2db07d38604ea2776c4c929a6",
-          "captured_at": "2026-12-26T21:24:53Z",
-          "title": "test(web): reescribe verify_web para la nueva portada y adapta tests del showcase retirado"
-        },
-        {
-          "id": "db01e87f126bb0d04471a56e0a6d0ad231ab3d69",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/db01e87f126bb0d04471a56e0a6d0ad231ab3d69",
-          "captured_at": "2026-12-26T21:16:39Z",
-          "title": "feat(web): nueva portada GEOS Digital aprobada (borrador)"
         }
       ],
       "releases": [
@@ -202,8 +234,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 0,
-      "etag": "\"af14a7ab26017e51cdb69c7bb8c1a0221db24b10025ea6624a887e0e87a3ff3b\""
+      "open_pull_requests": 1,
+      "etag": "\"7393faaa0a0ea31748922b712c1764f85414c5be8dcf6f2613f8d12efaef2370\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
@@ -212,28 +244,28 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "ccd2b70e75bfd7b1b5e6594b44ea2cb19b52c672",
-          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/ccd2b70e75bfd7b1b5e6594b44ea2cb19b52c672",
-          "captured_at": "2026-12-26T21:38:59Z",
-          "title": "feat(marea): mejora x10 con parallax, carta completa y reserva demostrable (#3)"
+          "id": "48879f99469583548d8a539f2ec53a303001f583",
+          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/48879f99469583548d8a539f2ec53a303001f583",
+          "captured_at": "2026-12-26T22:11:50Z",
+          "title": "fix(marea): paleta única mediterránea y hero simplificado (#6)"
         },
         {
-          "id": "df4527e489331a3f71e782f7e482b06f82cea884",
-          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/df4527e489331a3f71e782f7e482b06f82cea884",
-          "captured_at": "2026-12-26T21:38:35Z",
-          "title": "feat(marea): mejora x10 con parallax, carta completa y reserva demostrable"
+          "id": "d74c7fada717a9d174afb546c339ff627cfb0524",
+          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/d74c7fada717a9d174afb546c339ff627cfb0524",
+          "captured_at": "2026-12-26T22:11:33Z",
+          "title": "fix(marea): paleta única mediterránea y hero simplificado"
         },
         {
-          "id": "7c87c58a0efa31c7ab322db06affe1343d2faa13",
-          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/7c87c58a0efa31c7ab322db06affe1343d2faa13",
-          "captured_at": "2026-11-10T14:10:51Z",
-          "title": "ai(release): add changelog and bump 0.0.3 (risk-low)"
+          "id": "3185b12ad920e0a39c2ed0e7805f938610e3021c",
+          "url": "https://github.com/cristian-cardona-dev/marea-bistro-demo/commit/3185b12ad920e0a39c2ed0e7805f938610e3021c",
+          "captured_at": "2026-12-26T22:03:39Z",
+          "title": "Merge pull request #5 from cristian-cardona-dev/fix/marea-carta-calida-fotos"
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"5d37769467fa2b63a466cd8fc540c7598942a05ef79aa8f2269fb66dbf798977\""
+      "etag": "\"d10da5c981cb4f671ff8644e7d6e87ddadb103ce18c0f5eada44cc39fff3b718\""
     },
     {
       "id": "cristian-cardona-dev/opencode",
@@ -305,6 +337,36 @@
       "deployments": [],
       "open_pull_requests": 0,
       "etag": "\"ac3a85855a3ceb0c33ae8329e5b7250c712580c732c9fd50e7d60f55e25a1ede\""
+    },
+    {
+      "id": "cristian-cardona-dev/robin-barber-propuesta",
+      "url": "https://github.com/cristian-cardona-dev/robin-barber-propuesta",
+      "visibility": "public",
+      "pull_requests": [],
+      "commits": [
+        {
+          "id": "8df87e0008b5a3b8a8390ac37ea399a711e60ed0",
+          "url": "https://github.com/cristian-cardona-dev/robin-barber-propuesta/commit/8df87e0008b5a3b8a8390ac37ea399a711e60ed0",
+          "captured_at": "2026-12-26T23:44:35Z",
+          "title": "fix: foto real de Instagram en galería en lugar de imagen IA"
+        },
+        {
+          "id": "5687d7d91769a3de874926320048aa40d2b0dc4c",
+          "url": "https://github.com/cristian-cardona-dev/robin-barber-propuesta/commit/5687d7d91769a3de874926320048aa40d2b0dc4c",
+          "captured_at": "2026-12-26T23:35:15Z",
+          "title": "feat: hero cortando a pantalla completa, galería sin repeticiones y perfilado profesional"
+        },
+        {
+          "id": "b03a6c9b7909418ca3a8f26a497101f136e3f558",
+          "url": "https://github.com/cristian-cardona-dev/robin-barber-propuesta/commit/b03a6c9b7909418ca3a8f26a497101f136e3f558",
+          "captured_at": "2026-12-26T23:29:16Z",
+          "title": "fix: renombrar hero para evitar caché de la foto anterior"
+        }
+      ],
+      "releases": [],
+      "deployments": [],
+      "open_pull_requests": 0,
+      "etag": "\"5d8559f9b056a8ff3139e3004ca4a5060f3ef50da32021342379f7c67bb7a8d2\""
     },
     {
       "id": "cristian-cardona-dev/S.I-MaternitySpa",
