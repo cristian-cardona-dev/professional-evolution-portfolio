@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-28T06:37:47Z",
+  "captured_at": "2026-12-28T22:29:25Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -156,6 +156,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "c87c226e1d4e8f83dae8cc5683c5644a366db560",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/c87c226e1d4e8f83dae8cc5683c5644a366db560",
+          "captured_at": "2026-12-28T16:39:12Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "47e2488ad400d2c156900c8902ef7b34c17cd443",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/47e2488ad400d2c156900c8902ef7b34c17cd443",
           "captured_at": "2026-12-27T13:16:27Z",
@@ -168,19 +175,12 @@
           "captured_at": "2026-12-26T13:03:13Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "34fbe2b25c9aafae5c0e97d5b01d181205131375",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/34fbe2b25c9aafae5c0e97d5b01d181205131375",
-          "captured_at": "2026-12-25T13:46:40Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"46028709ae29028d8658ef813e12265f7265b32c63e2bed6877fe48b1f04642d\""
+      "etag": "\"eced7cc33677f4775744874271e90b37fb333b41e5eecb8dbee4451669d8e741\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -207,22 +207,22 @@
       "pull_requests": [],
       "commits": [
         {
-          "id": "107623dad88545de4c82d2dc03a6f6948219773d",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/107623dad88545de4c82d2dc03a6f6948219773d",
-          "captured_at": "2026-12-27T15:43:40Z",
-          "title": "Merge pull request #88 from cristian-cardona-dev/feat/metricas-reel-dulcero"
+          "id": "7a9786662aed15b62459f3f195fc597a53572a9b",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/7a9786662aed15b62459f3f195fc597a53572a9b",
+          "captured_at": "2026-12-28T18:40:33Z",
+          "title": "Merge pull request #90 from cristian-cardona-dev/issueflow/1453786090/82/gen1-2026-12-28T08-57-20"
         },
         {
-          "id": "086e5e4016d4a374a63198f6712150bf172312d1",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/086e5e4016d4a374a63198f6712150bf172312d1",
-          "captured_at": "2026-12-27T15:42:27Z",
-          "title": "feat(web): cifras reales de Instagram en la tarjeta del reel del dulcero"
+          "id": "2466fe7d3ffc200b3515ad4a8283f3caea3fae76",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/2466fe7d3ffc200b3515ad4a8283f3caea3fae76",
+          "captured_at": "2026-12-28T10:08:41Z",
+          "title": "fix(web): reforzar gate anti-fugas y coherencia de demos (Issue #82)"
         },
         {
-          "id": "c397dd84d76131d20f8665f4d1508d01164617c9",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c397dd84d76131d20f8665f4d1508d01164617c9",
-          "captured_at": "2026-12-27T15:30:49Z",
-          "title": "Merge pull request #87 from cristian-cardona-dev/feat/sensaciones-kids-catalogo"
+          "id": "97cccc0c91f18a97ba9d52acfc89a16b111174c8",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/97cccc0c91f18a97ba9d52acfc89a16b111174c8",
+          "captured_at": "2026-12-28T09:48:14Z",
+          "title": "refactor(web): retirar showcase publico y catalogo no usado (Issue #82)"
         }
       ],
       "releases": [
@@ -234,8 +234,8 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 2,
-      "etag": "\"f78e99ec7dc2d5aeb45f2370d6dd369735bbcf49c927f9b5ab13b0ff5a48ba6c\""
+      "open_pull_requests": 1,
+      "etag": "\"7ba1d12749948b6c5619d994667cd08a2436bc4b0185b3c1f976891da9036054\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
