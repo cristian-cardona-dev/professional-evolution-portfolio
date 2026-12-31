@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2026-12-31T06:23:55Z",
+  "captured_at": "2026-12-31T19:52:07Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -156,6 +156,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "e92b5f013a42b252685337a4a4b79dc666b59ce6",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/e92b5f013a42b252685337a4a4b79dc666b59ce6",
+          "captured_at": "2026-12-31T14:31:39Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "42a8d93a8c08642962b394035b64e971eeaaceee",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/42a8d93a8c08642962b394035b64e971eeaaceee",
           "captured_at": "2026-12-30T14:19:18Z",
@@ -168,19 +175,12 @@
           "captured_at": "2026-12-29T15:00:31Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "c87c226e1d4e8f83dae8cc5683c5644a366db560",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/c87c226e1d4e8f83dae8cc5683c5644a366db560",
-          "captured_at": "2026-12-28T16:39:12Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"3d89263e01e734cb15eebb93ba172deb1a331fdb00b4dda895774adf9d5364b0\""
+      "etag": "\"4110603a20aa2e43730ab0288c5b68671fcb55b77e915e8809efc3976d5f5b79\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -207,22 +207,22 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "39018d8281ad0fe36d5c9ae7e4579dfbf6555f12",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/39018d8281ad0fe36d5c9ae7e4579dfbf6555f12",
+          "captured_at": "2026-12-31T11:25:14Z",
+          "title": "Merge pull request #92 from cristian-cardona-dev/feat/brasa-burger-card"
+        },
+        {
+          "id": "c343e592e15e1c9d4656feccc1852b05d92346c1",
+          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/c343e592e15e1c9d4656feccc1852b05d92346c1",
+          "captured_at": "2026-12-31T11:22:59Z",
+          "title": "feat(web): tarjeta BRASA Burger Club en Demos para negocios locales"
+        },
+        {
           "id": "0953d74183b3414af5ec2cce2985fcb16d64f576",
           "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/0953d74183b3414af5ec2cce2985fcb16d64f576",
           "captured_at": "2026-12-29T10:32:28Z",
           "title": "Merge pull request #91 from cristian-cardona-dev/ai/tiktok-review-web"
-        },
-        {
-          "id": "b3694703999c2308a34423df0c6afcbf3da3167d",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/b3694703999c2308a34423df0c6afcbf3da3167d",
-          "captured_at": "2026-12-29T10:29:32Z",
-          "title": "fix(web): nombrar video.upload/video.publish en privacy.html para el gate de revision TikTok"
-        },
-        {
-          "id": "de7019b7d2a6800ff3c8fa4a5c33a1a2ea237f35",
-          "url": "https://github.com/cristian-cardona-dev/iniciativa-digital/commit/de7019b7d2a6800ff3c8fa4a5c33a1a2ea237f35",
-          "captured_at": "2026-12-29T10:25:35Z",
-          "title": "feat(web): pagina SocialOps para TikTok, terms, privacy y borrado de datos para la revision de TikTok"
         }
       ],
       "releases": [
@@ -235,7 +235,7 @@
       ],
       "deployments": [],
       "open_pull_requests": 1,
-      "etag": "\"31a14c62c7c9ecb32b74f383b28a1dbc23bbcf417b97a6cb4bfbabe5324fa35a\""
+      "etag": "\"df7561658ebc69b23cd33126780957a75d141cd978aaedb46e685af8a934df44\""
     },
     {
       "id": "cristian-cardona-dev/marea-bistro-demo",
