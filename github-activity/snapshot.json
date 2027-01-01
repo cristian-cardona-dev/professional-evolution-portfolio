@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "snapshot_id": "public-github-activity-fixture-01",
-  "captured_at": "2027-01-01T06:56:48Z",
+  "captured_at": "2027-01-01T19:53:32Z",
   "status": {
     "availability": "available",
     "stale": false,
@@ -156,6 +156,13 @@
       "pull_requests": [],
       "commits": [
         {
+          "id": "573d67fd9c8d8da2b3dffaa5b5b9575b51c1eef3",
+          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/573d67fd9c8d8da2b3dffaa5b5b9575b51c1eef3",
+          "captured_at": "2027-01-01T14:58:10Z",
+          "title": "Update github-metrics.svg - [Skip GitHub Action]",
+          "bot": true
+        },
+        {
           "id": "e92b5f013a42b252685337a4a4b79dc666b59ce6",
           "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/e92b5f013a42b252685337a4a4b79dc666b59ce6",
           "captured_at": "2026-12-31T14:31:39Z",
@@ -168,19 +175,12 @@
           "captured_at": "2026-12-30T14:19:18Z",
           "title": "Update github-metrics.svg - [Skip GitHub Action]",
           "bot": true
-        },
-        {
-          "id": "1f046efe8bb4b8258965af4297bda511078fc537",
-          "url": "https://github.com/cristian-cardona-dev/cristian-cardona-dev/commit/1f046efe8bb4b8258965af4297bda511078fc537",
-          "captured_at": "2026-12-29T15:00:31Z",
-          "title": "Update github-metrics.svg - [Skip GitHub Action]",
-          "bot": true
         }
       ],
       "releases": [],
       "deployments": [],
       "open_pull_requests": 0,
-      "etag": "\"4110603a20aa2e43730ab0288c5b68671fcb55b77e915e8809efc3976d5f5b79\""
+      "etag": "\"86b1b3584273128389ed3386666f490efecf7da20bbe7e7d83851e7844e65d3b\""
     },
     {
       "id": "cristian-cardona-dev/HunterX",
@@ -234,7 +234,7 @@
         }
       ],
       "deployments": [],
-      "open_pull_requests": 1,
+      "open_pull_requests": 2,
       "etag": "\"df7561658ebc69b23cd33126780957a75d141cd978aaedb46e685af8a934df44\""
     },
     {
